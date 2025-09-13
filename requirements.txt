@@ -1,0 +1,11 @@
+pandas==2.3.2
+numpy==2.2.6
+scikit-learn==1.7.2
+xgboost==3.0.5
+joblib==1.5.2
+flask==3.1.2
+flask-cors==6.0.1
+deap==1.4.0
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+python-dotenv==1.0.0
